@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CV - Azula Zurel Alexa</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;700&display=swap');
+
+        :root {
+            --primary-pink: #f472b6;
+            --primary-blue: #60a5fa;
+            --dark-pink: #db2777;
+            --dark-blue: #2563eb;
+        }
+
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background-color: #fdf2f8;
+            overflow-x: hidden;
+        }
+
+        /* Animasi Latar Belakang Bergerak */
+        .blob {
+            position: fixed;
+            width: 500px;
+            height: 500px;
+            border-radius: 50%;
+            filter: blur(80px);
+            z-index: -1;
+            opacity: 0.4;
+            animation: move 20s infinite alternate ease-in-out;
+        }
+
+        @keyframes move {
+            from { transform: translate(-10%, -10%); background: #fbcfe8; }
+            to { transform: translate(80vw, 70vh); background: #bfdbfe; }
+        }
+
+        /* Ikon Melayang Lucu */
+        .float-element {
+            position: fixed;
+            z-index: -1;
+            opacity: 0.2;
+            animation: floatingIcon 6s infinite ease-in-out;
+        }
+
+        @keyframes floatingIcon {
+            0%, 100% { transform: translateY(0) rotate(0deg); }
+            50% { transform: translateY(-20px) rotate(20deg); }
+        }
+
+        /* Reveal Animation */
+        .reveal {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.8s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        }
+
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Glassmorphism */
+        .glass {
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.5);
+        }
+
+        .header-gradient {
+            background: linear-gradient(135deg, var(--primary-pink) 0%, var(--primary-blue) 100%);
+            position: relative;
+        }
+
+        /* Efek Goyang Lucu pada Foto */
+        .jiggle:hover {
+            animation: jiggle 0.5s ease-in-out infinite;
+        }
+
+        @keyframes jiggle {
+            0%, 100% { transform: rotate(-3deg); }
+            50% { transform: rotate(3deg); }
+        }
+
+        /* Progress Bar */
+        .progress-bar {
+            height: 8px;
+            background: #e5e7eb;
+            border-radius: 10px;
+            overflow: hidden;
+        }
+
+        .progress-fill {
+            height: 100%;
+            background: linear-gradient(90deg, var(--primary-pink), var(--primary-blue));
+            width: 0;
+            transition: width 2s cubic-bezier(0.1, 0.42, 0.41, 1);
+        }
+
+        .active .fill-1 { width: 95%; }
+        .active .fill-2 { width: 90%; }
+        .active .fill-3 { width: 85%; }
+
+        /* Bounce Hover Efek */
+        .hover-bounce {
+            transition: all 0.3s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+        }
+
+        .hover-bounce:hover {
+            transform: scale(1.05) translateY(-5px);
+            box-shadow: 0 15px 30px rgba(244, 114, 182, 0.2);
+        }
+
+        /* Cursor Custom Sederhana */
+        .active .dot-pulse {
+            animation: pulse-dot 2s infinite;
+        }
+
+        @keyframes pulse-dot {
+            0% { box-shadow: 0 0 0 0 rgba(244, 114, 182, 0.7); }
+            70% { box-shadow: 0 0 0 10px rgba(244, 114, 182, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(244, 114, 182, 0); }
+        }
+    </style>
+</head>
+<body class="text-slate-800">
+
+    <!-- Elemen Latar Belakang -->
+    <div class="blob"></div>
+    <i class="fas fa-heart float-element text-pink-400 text-4xl" style="top: 10%; left: 5%; animation-delay: 0s;"></i>
+    <i class="fas fa-music float-element text-blue-400 text-3xl" style="top: 40%; right: 10%; animation-delay: 2s;"></i>
+    <i class="fas fa-star float-element text-yellow-300 text-2xl" style="bottom: 20%; left: 15%; animation-delay: 4s;"></i>
+
+    <div class="max-w-6xl mx-auto py-12 px-6">
+        <!-- Header Profile Section -->
+        <header class="header-gradient rounded-[3rem] p-10 md:p-14 text-white shadow-2xl reveal flex flex-col md:flex-row items-center gap-12 mb-12 relative overflow-hidden">
+            <!-- Dekorasi Glitter -->
+            <div class="absolute top-5 left-10 opacity-20 animate-pulse"><i class="fas fa-sparkles text-4xl"></i></div>
+            
+            <div class="relative group">
+                <div class="w-52 h-52 md:w-64 md:h-64 rounded-full border-8 border-white/30 overflow-hidden shadow-2xl transition-all duration-500 jiggle cursor-pointer">
+                    <img src="WhatsApp Image 2026-02-05 at 12.45.48.jpeg" alt="Foto Azula Zurel Alexa" class="w-full h-full object-cover">
+                </div>
+                <div class="absolute -bottom-2 -right-2 bg-white text-pink-500 p-4 rounded-full shadow-lg animate-bounce">
+                    <i class="fas fa-microphone-alt text-xl"></i>
+                </div>
+            </div>
+            
+            <div class="text-center md:text-left z-10">
+                <h1 class="text-4xl md:text-6xl font-extrabold mb-4 tracking-tight drop-shadow-md">Azula Zurel Alexa</h1>
+                <p class="text-pink-50 text-xl md:text-2xl font-medium mb-8 italic opacity-90">
+                    <span id="typing-text"></span><span class="animate-ping">|</span>
+                </p>
+                
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 text-sm font-semibold">
+                    <div class="flex items-center gap-4 bg-white/10 p-3 rounded-2xl backdrop-blur-md hover:bg-white/20 transition-colors">
+                        <i class="fas fa-birthday-cake text-pink-200 text-lg"></i> 02 April 2008
+                    </div>
+                    <div class="flex items-center gap-4 bg-white/10 p-3 rounded-2xl backdrop-blur-md hover:bg-white/20 transition-colors">
+                        <i class="fas fa-phone-alt text-blue-200 text-lg"></i> 08892896579
+                    </div>
+                    <div class="flex items-center gap-4 bg-white/10 p-3 rounded-2xl backdrop-blur-md hover:bg-white/20 transition-colors">
+                        <i class="fab fa-instagram text-pink-200 text-lg"></i> @urell_22
+                    </div>
+                    <div class="flex items-center gap-4 bg-white/10 p-3 rounded-2xl backdrop-blur-md hover:bg-white/20 transition-colors">
+                        <i class="fas fa-map-marker-alt text-blue-200 text-lg"></i> Dayeuhkolot, Bandung
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+            <!-- Left Column -->
+            <div class="lg:col-span-4 space-y-8">
+                <!-- Kontak Detil -->
+                <section class="glass p-8 rounded-[2rem] shadow-sm reveal active hover-bounce">
+                    <h2 class="text-xl font-bold mb-6 text-pink-600 flex items-center gap-3">
+                        <i class="fas fa-map-pin animate-bounce"></i> Lokasi Saya
+                    </h2>
+                    <p class="text-gray-600 text-sm leading-relaxed">
+                        Kec. Dayeuhkolot, Desa Citeureup, Jln. Dayeuhkolot, Kp. Pasigaran, RT 05 / RW 09.
+                    </p>
+                </section>
+
+                <!-- Keahlian -->
+                <section class="glass p-8 rounded-[2rem] shadow-sm reveal active hover-bounce">
+                    <h2 class="text-xl font-bold mb-6 text-blue-600">Keahlian Lucu</h2>
+                    <div class="space-y-6">
+                        <div>
+                            <div class="flex justify-between text-xs font-bold mb-2 uppercase text-gray-500">
+                                <span>Komunikatif <i class="fas fa-comment-dots text-pink-300"></i></span>
+                                <span>95%</span>
+                            </div>
+                            <div class="progress-bar"><div class="progress-fill fill-1"></div></div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between text-xs font-bold mb-2 uppercase text-gray-500">
+                                <span>Kerja Sama Tim <i class="fas fa-hands-helping text-blue-300"></i></span>
+                                <span>90%</span>
+                            </div>
+                            <div class="progress-bar"><div class="progress-fill fill-2"></div></div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between text-xs font-bold mb-2 uppercase text-gray-500">
+                                <span>Tanggung Jawab <i class="fas fa-shield-alt text-pink-300"></i></span>
+                                <span>85%</span>
+                            </div>
+                            <div class="progress-bar"><div class="progress-fill fill-3"></div></div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Bahasa & Hobi -->
+                <section class="glass p-8 rounded-[2rem] shadow-sm reveal active hover-bounce">
+                    <h2 class="text-xl font-bold mb-6 text-pink-600">Bahasa</h2>
+                    <div class="flex flex-wrap gap-2 mb-8">
+                        <span class="bg-pink-100 text-pink-700 px-4 py-2 rounded-xl text-xs font-bold hover:scale-110 transition-transform">Indonesia</span>
+                        <span class="bg-blue-100 text-blue-700 px-4 py-2 rounded-xl text-xs font-bold hover:scale-110 transition-transform">Inggris</span>
+                    </div>
+
+                    <h2 class="text-xl font-bold mb-4 text-blue-600">Hobi Tersayang</h2>
+                    <div class="flex items-center gap-4 bg-white p-4 rounded-2xl border border-pink-50 hover:shadow-inner transition-shadow">
+                        <div class="bg-pink-500 text-white p-3 rounded-full animate-pulse">
+                            <i class="fas fa-microphone"></i>
+                        </div>
+                        <span class="font-bold text-gray-700">Menyanyi</span>
+                    </div>
+                </section>
+            </div>
+
+            <!-- Right Column -->
+            <div class="lg:col-span-8 space-y-8">
+                <!-- Tentang Diri -->
+                <section class="glass p-10 rounded-[2.5rem] shadow-sm reveal active">
+                    <h2 class="text-2xl font-extrabold mb-6 text-transparent bg-clip-text bg-gradient-to-r from-pink-600 to-blue-600">Halo, Ini Saya! ✨</h2>
+                    <p class="text-gray-600 leading-relaxed text-lg">
+                        Fresh graduate IPS dari **SMA KARYA PEMBANGUNAN BALEENDAH** yang sangat bersemangat dalam pelayanan pelanggan. Saya tipe orang yang **senang belajar hal baru** dan **gercep** (gerak cepat) dalam beradaptasi. Komunikasi adalah kunci saya untuk membuat pelanggan tersenyum puas!
+                    </p>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mt-8">
+                        <div class="flex items-center gap-3 bg-pink-50 p-4 rounded-2xl border border-pink-100 hover:rotate-1 transition-transform">
+                            <i class="fas fa-clock text-pink-500"></i>
+                            <span class="text-sm font-bold text-pink-700">Siap Kerja 3 Shift!</span>
+                        </div>
+                        <div class="flex items-center gap-3 bg-blue-50 p-4 rounded-2xl border border-blue-100 hover:-rotate-1 transition-transform">
+                            <i class="fas fa-smile-beam text-blue-500"></i>
+                            <span class="text-sm font-bold text-blue-700">Tahan Tekanan, Tetap Senyum</span>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Riwayat Pendidikan -->
+                <section class="glass p-10 rounded-[2.5rem] shadow-sm reveal active">
+                    <h2 class="text-2xl font-extrabold mb-10">Jejak Langkah Sekolah 🎒</h2>
+                    <div class="ml-4 border-l-4 border-pink-100 relative space-y-12">
+                        <!-- SMA -->
+                        <div class="pl-12 relative group">
+                            <div class="absolute -left-[14px] top-0 w-6 h-6 rounded-full bg-pink-500 ring-4 ring-pink-50 group-hover:scale-150 transition-transform dot-pulse"></div>
+                            <span class="text-pink-500 text-xs font-black uppercase tracking-tighter">2023 - 2026</span>
+                            <h3 class="text-xl font-bold text-slate-800 group-hover:text-pink-600 transition-colors">SMA KARYA PEMBANGUNAN BALEENDAH</h3>
+                            <p class="text-gray-500 text-sm font-medium">IPS - Fokus pada masa depan!</p>
+                        </div>
+                        <!-- SMP -->
+                        <div class="pl-12 relative group">
+                            <div class="absolute -left-[14px] top-0 w-6 h-6 rounded-full bg-blue-500 ring-4 ring-blue-50 group-hover:scale-150 transition-transform"></div>
+                            <span class="text-blue-500 text-xs font-black uppercase tracking-tighter">2020 - 2023</span>
+                            <h3 class="text-xl font-bold text-slate-800">Sekolah Menengah Pertama</h3>
+                            <p class="text-gray-500 text-sm font-medium">Masa remaja yang seru</p>
+                        </div>
+                        <!-- SD -->
+                        <div class="pl-12 relative group">
+                            <div class="absolute -left-[14px] top-0 w-6 h-6 rounded-full bg-pink-300 ring-4 ring-pink-50 group-hover:scale-150 transition-transform"></div>
+                            <span class="text-pink-300 text-xs font-black uppercase tracking-tighter">2014 - 2020</span>
+                            <h3 class="text-xl font-bold text-slate-800">Sekolah Dasar</h3>
+                            <p class="text-gray-500 text-sm font-medium">Awal mula belajar banyak hal</p>
+                        </div>
+                        <!-- TK & PAUD -->
+                        <div class="pl-12 relative group">
+                            <div class="absolute -left-[14px] top-0 w-6 h-6 rounded-full bg-blue-200 ring-4 ring-blue-50 group-hover:scale-150 transition-transform"></div>
+                            <div class="space-y-4">
+                                <div>
+                                    <span class="text-blue-300 text-xs font-black uppercase">2014</span>
+                                    <h3 class="text-lg font-bold text-slate-600">TK (Masa Bermain)</h3>
+                                </div>
+                                <div>
+                                    <span class="text-blue-200 text-xs font-black uppercase">2013</span>
+                                    <h3 class="text-lg font-bold text-slate-500">PAUD (Awal Keceriaan)</h3>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </div>
+
+        <footer class="mt-20 text-center reveal active">
+            <div class="inline-flex gap-8 mb-8 p-4 bg-white/50 rounded-full backdrop-blur-md border border-white">
+                <a href="#" class="text-pink-400 hover:text-pink-600 transition-all text-2xl hover:rotate-12 transform"><i class="fab fa-instagram"></i></a>
+                <a href="#" class="text-blue-400 hover:text-blue-600 transition-all text-2xl hover:-rotate-12 transform"><i class="fab fa-facebook-f"></i></a>
+                <a href="#" class="text-pink-400 hover:text-pink-600 transition-all text-2xl hover:scale-125 transform"><i class="fab fa-whatsapp"></i></a>
+            </div>
+            <p class="text-slate-400 text-sm font-bold tracking-widest uppercase">✨ Azula Zurel Alexa • 2024 ✨</p>
+        </footer>
+    </div>
+
+    <script>
+        // Scroll Reveal Animation
+        function reveal() {
+            var reveals = document.querySelectorAll(".reveal");
+            for (var i = 0; i < reveals.length; i++) {
+                var windowHeight = window.innerHeight;
+                var elementTop = reveals[i].getBoundingClientRect().top;
+                var elementVisible = 100;
+                if (elementTop < windowHeight - elementVisible) {
+                    reveals[i].classList.add("active");
+                }
+            }
+        }
+
+        // Typing Effect
+        const text = "Berorientasi pada pelayanan pelanggan & adaptif";
+        let index = 0;
+        function typeEffect() {
+            if (index < text.length) {
+                document.getElementById("typing-text").innerHTML += text.charAt(index);
+                index++;
+                setTimeout(typeEffect, 100);
+            }
+        }
+
+        window.addEventListener("scroll", reveal);
+        window.addEventListener("load", () => {
+            reveal();
+            setTimeout(typeEffect, 1000); // Mulai ngetik setelah 1 detik
+        });
+    </script>
+</body>
+</html>
